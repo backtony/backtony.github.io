@@ -25,6 +25,7 @@
           * 격자 분류(S2)와 재판정(Lucene)의 도형 차이(구면 최단 경로 vs 평면 직선)로 발생한 판정 불일치를 Lucene 기준으로 통일해, 기존 OpenSearch와 판정 정합성 확보
           * 요청 경로에서 OpenSearch 도형 연산을 제거해 **OpenSearch CPU 사용률 약 87% 감소 및 파드당 처리량 약 137% 향상 (1,694 → 4,014 RPS)**
           * 대규모 행사 트래픽 시 OpenSearch 부하로 낮췄던 API rate limit을 동일한 파드 구성에서 **700/s → 10,000/s로 확대**
+          * 성능 개선 과정 **사내 테크톡 발표**
 
     - layout: top-middle
       name: 실시간 랭킹 시스템 고도화
